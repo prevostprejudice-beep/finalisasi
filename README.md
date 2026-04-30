@@ -1,2 +1,1 @@
-# finalisasi
-deploy the app
+# analisis_propagadaRadikal
