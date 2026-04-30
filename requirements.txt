@@ -2,10 +2,12 @@ streamlit
 pandas
 numpy
 scikit-learn>=1.2
+scipy
 plotly
 matplotlib
 wordcloud
 networkx
+reportlab
 transformers
 torch
 sentence-transformers
